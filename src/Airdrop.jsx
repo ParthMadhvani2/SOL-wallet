@@ -1,6 +1,6 @@
 import { useConnection, useWallet } from "@solana/wallet-adapter-react"
 
-export function RequestAirdrop() {
+export function Airdrop() {
     const wallet = useWallet();
     const { connection } = useConnection();
 

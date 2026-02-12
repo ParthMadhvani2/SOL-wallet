@@ -6,10 +6,12 @@ import {
     WalletDisconnectButton,
     WalletMultiButton
 } from '@solana/wallet-adapter-react-ui';
+import { clusterApiUrl } from '@solana/web3.js';
 
 import '@solana/wallet-adapter-react-ui/styles.css';
 import { Airdrop } from './Airdrop';
-import { ShowSolBalance } from '../SolBalance';
+import { ShowSolBalance } from './SolBalance';
+import { SendTokens } from './SendTokens';
 
 function App() {
   const network = WalletAdapterNetwork.Devnet;
@@ -24,9 +26,9 @@ function App() {
                   <WalletMultiButton />
                   <WalletDisconnectButton />
                 </div>
-                <h1>Hello hi there</h1>
-                <Airdrop></Airdrop>
+                <Airdrop />
                 <ShowSolBalance /> 
+                <SendTokens />
               </WalletModalProvider>
           </WalletProvider>
       </ConnectionProvider>
